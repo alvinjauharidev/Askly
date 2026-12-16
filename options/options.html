@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Settings</title>
+    <link rel="stylesheet" href="options.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Settings</h1>
+
+        <div class="setting-group">
+            <label>Theme</label>
+            <select id="themeSelector">
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+            </select>
+        </div>
+
+        <div class="setting-group">
+            <label>Default Provider</label>
+            <select id="defaultProvider">
+                <option value="gemini">Gemini (Recommended)</option>
+                <option value="openrouter">OpenRouter</option>
+                <option value="huggingface">Hugging Face</option>
+            </select>
+        </div>
+
+        <div class="provider-card">
+            <h3>Gemini</h3>
+            <input type="password" id="gemini-key" placeholder="API Key" />
+            <input type="text" id="gemini-model" placeholder="Model (e.g. gemini-2.5-flash)" />
+        </div>
+
+        <div class="provider-card">
+            <h3>OpenRouter</h3>
+            <input type="password" id="openrouter-key" placeholder="API Key" />
+            <input type="text" id="openrouter-model" placeholder="Model (e.g. openrouter/free)" />
+        </div>
+
+        <div class="provider-card">
+            <h3>Hugging Face</h3>
+            <input type="password" id="hf-key" placeholder="API Key" />
+            <input type="text" id="hf-model" placeholder="Model (e.g. meta-llama/Llama-3.2-3B-Instruct)" />
+        </div>
+
+        <button id="saveBtn">Save Configuration</button>
+        <span id="status"></span>
+    </div>
+    <script src="options.js"></script>
+</body>
+
+</html>
